@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Profile</h2>
+<p><b>Username:</b> {{ current_user.username }}</p>
+<img src="{{ url_for('static', filename='uploads/' ~ current_user.profile_image) }}" width="150" style="border-radius:50%">
+<form method="POST" enctype="multipart/form-data">
+    <label>Change profile image:</label>
+    <input type="file" name="profile_image" accept="image/*">
+    <button type="submit">Update Profile</button>
+</form>
+{% endblock %}

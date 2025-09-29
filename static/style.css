@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+nav {
+    background: #2c3e50;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+h2 {
+    color: #2c3e50;
+}
+form input, form textarea, form button {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+}
+form button {
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+form button:hover {
+    background: #2980b9;
+}
+.post {
+    padding: 15px;
+    border-bottom: 1px solid #ccc;
+}
+.post img {
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+/* Generic button */
+.btn {
+  display: inline-block;
+  padding: 6px 10px;
+  font-size: 14px;
+  line-height: 1;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  color: #fff;
+  margin-right: 6px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+  transition: transform .08s ease, box-shadow .12s ease, opacity .12s ease;
+}
+
+.btn-edit {
+  background: linear-gradient(180deg,#4aa3df,#2b82c7);
+}
+.btn-edit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(43,130,199,0.18);
+  opacity: 0.98;
+}
+
+.btn-delete {
+  background: linear-gradient(180deg,#ff6b6b,#e04444);
+}
+.btn-delete:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(224,68,68,0.18);
+}
+
+.btn-telegram {
+  background: linear-gradient(180deg,#33d17a,#0fa55a);
+}
+.btn-telegram:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(15,165,90,0.18);
+}
+
+.btn .icon {
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.inline-form {
+  display: inline-block;
+  margin: 0;
+}
+.inline-form button {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+}
